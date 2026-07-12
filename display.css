@@ -1,42 +1,134 @@
 body {
     margin: 0;
-    background-color: #8ECA3C;
+    background-color: #393E46;
+    font-family: "Press Start 2P", cursive;
+}
+
+header {
+    text-align: center;
+    color: white;
+    padding: 30px 0;
 }
 
 main {
-    justify-content: center;
-    justify-items: center;
-    padding-top: 100px;
-    align-items: center;
     display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .container1 {
-    justify-content: center;
-    align-items: center;
+
+    background-color: #222831;
+
+    padding: 25px;
+
     border-radius: 25px;
-    display: flex;
 
-    background-color: #499A13;
-    width: 80%;
+    display: grid;
 
-    min-width: 300px;
-    max-width: 800px;
+    gap: 20px;
 
-    height: 60vh;
+    justify-content: left;
 
-    min-height: 250px;
-    max-height: 600px;
-    
+    color: #ffffff;
+
+    max-width: 100%;
+    min-width: 80%;
+
+
 }
 
-.box {
-    justify-content: center;
-    border-radius: 15px;
-    align-items: center;
-    display: flex;
-    width: 100px;
-    height: 100px;
 
-    background-color: #BBDC12;
+.line {
+    border: none;
+    height: 2px;
+    background-color: white;
+
+    width: 82%;
+    margin: 20px auto;
+}
+
+.card {
+    width: 80%;
+    height: 500px;
+
+    border-radius: 20px;
+    color: white;
+
+    display: flex;
+    flex-direction: row;
+
+    gap: 20px;
+
+    padding: 20px;
+}
+
+.left-box {
+
+    padding-top: 10px;
+
+    flex: 1;
+
+    border-radius: 15px;
+
+    display: grid;
+    justify-content: center;
+    align-items: center;
+
+    grid-template-columns: repeat(3, 80px);
+    grid-template-rows: repeat(4, 80px);
+
+    gap: 15px;
+}
+
+
+.right-box {
+
+    flex: 1;
+
+    border-radius: 15px;
+
+    display: grid;
+    justify-content: center;
+    align-items: center;
+
+    grid-template-columns: repeat(6, 80px);
+    grid-template-rows: repeat(4, 80px);
+
+    gap: 15px;
+}
+
+.num{
+    color: white;
+    width: 80px;
+    height: 80px;
+
+    border: none;
+    border-radius: 15px;
+
+    background: #C4B6B6;
+
+    font-family: "Press Start 2P", cursive;
+    font-size: 24px;
+
+    cursor: pointer;
+
+    box-shadow: 0 8px 0 #7E7474;
+
+    transition: .1s;
+}
+
+.num:active {
+
+    transform: translateY(8px);
+
+    box-shadow: none;
 }
